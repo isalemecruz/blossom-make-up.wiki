@@ -1,1 +1,0 @@
-O intuito do projeto é simplificar ações que o administrador e o funcionário realizam todos os dias e minimizar eventuais problemas 
